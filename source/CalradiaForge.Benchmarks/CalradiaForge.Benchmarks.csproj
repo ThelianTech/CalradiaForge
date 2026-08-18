@@ -9,6 +9,15 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Remove="Nexus.Benchmarks\**" />
+    <Compile Remove="UI.Benchmarks\**" />
+    <EmbeddedResource Remove="Nexus.Benchmarks\**" />
+    <EmbeddedResource Remove="UI.Benchmarks\**" />
+    <None Remove="Nexus.Benchmarks\**" />
+    <None Remove="UI.Benchmarks\**" />
+  </ItemGroup>
+
+  <ItemGroup>
     <PackageReference Include="BenchmarkDotNet" Version="0.15.2" />
     <PackageReference Include="Microsoft.VisualStudio.DiagnosticsHub.BenchmarkDotNetDiagnosers" Version="18.7.37220.1" />
   </ItemGroup>
@@ -19,7 +28,5 @@
 
   <ItemGroup>
     <Folder Include="Core.Benchmarks\" />
-    <Folder Include="Nexus.Benchmarks\" />
-    <Folder Include="UI.Benchmarks\" />
   </ItemGroup>
 </Project>
