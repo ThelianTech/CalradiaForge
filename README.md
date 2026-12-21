@@ -312,6 +312,12 @@ CalradiaForge is built around a **layered architecture** and a strict separation
 
 ### Architecture at a Glance
 
+[![CalradiaForge Architecture Diagram](https://gitdiagram.com/theliantech/calradiaforge/diagram.png)](https://gitdiagram.com/theliantech/calradiaforge)
+
+> GitDiagram is a supplementary view based on a documentation-only snapshot of
+> the default branch. It does not reflect the v0.14 refactor. See the maintained
+> [Solution Architecture](docs/01_Architecture/Solution_Architecture.md) for the current structure.
+
 - **UI Layer (WPF Application)**
  - Navigation (Mods, Modpacks, Settings, FAQ)
  - Visual styling, theming, and interaction

@@ -17,6 +17,17 @@ ConsoleUtils, Tests, and Benchmarks. `source/CalradiaForge.slnx` is the solution
 entry point. The project-reference graph is documented in
 [Dependency Direction](Dependency_Direction.md).
 
+## Interactive Architecture Diagram
+
+[![CalradiaForge Architecture Diagram](https://gitdiagram.com/theliantech/calradiaforge/diagram.png)](https://gitdiagram.com/theliantech/calradiaforge)
+
+[Open the interactive diagram on GitDiagram](https://gitdiagram.com/theliantech/calradiaforge).
+
+> This supplementary visualization is based on a documentation-only snapshot
+> of the default branch (`master_docs`) and does not reflect the v0.14 refactor
+> on `dev-release`. The maintained architecture documentation and accepted
+> source code remain authoritative.
+
 ## Ownership
 
 - UI is the WPF host and composition/lifecycle owner.

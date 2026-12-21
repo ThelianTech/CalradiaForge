@@ -25,6 +25,9 @@ follow the relevant capability and system links:
 - Security boundaries: [Security](../07_Security/README.md)
 - Release records: [Releases](../08_Releases/README.md)
 
+For a supplementary visual overview, see the
+[Interactive Architecture Diagram](../01_Architecture/Solution_Architecture.md#interactive-architecture-diagram).
+
 ## Reader routing
 
 | Reader | Start here |
